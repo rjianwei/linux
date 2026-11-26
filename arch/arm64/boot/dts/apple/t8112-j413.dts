@@ -631,3 +631,7 @@
 &m2_aop_spmi1_sideband {
 	status = "okay";
 };
+
+&sleep {
+	status = "okay";
+};
